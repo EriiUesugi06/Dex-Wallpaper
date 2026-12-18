@@ -1,5 +1,5 @@
 # OpenMotion Wallpaper 3.1 (wallpaper only)
-Independent video wallpaper for Samsung DeX, with Glass Dock removed completely. No overlay or foreground service permissions, no serial/IMEI lock, root, LSPosed, or network access. The APK upgrades OpenMotion 3.0 beta and retains the imported video.
+Independent video wallpaper for Samsung DeX. No overlay or foreground service permissions, no serial/IMEI lock, root, LSPosed, or network access.
 Tested on Galaxy Z Fold4 SM-F936N, Android 16 / One UI 8. Logcat confirmed video decoding and frame rendering on external display 12 after upgrading to this APK.
 
 ## Install and recover wallpaper
